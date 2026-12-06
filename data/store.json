@@ -1,1 +1,208 @@
-
+{
+  "schema_version": 3,
+  "users": {
+    "candidate@hiresense.ai": {
+      "user_id": "usr_cand_01",
+      "full_name": "Alex Rivera",
+      "email": "candidate@hiresense.ai",
+      "password_hash": "e8064b9fe90581ec34d91f4c74e395ed8a434aa3ffb3aca3a99b05ec0dd804d9",
+      "role": "candidate",
+      "title": "Full Stack Software Engineer",
+      "created_at": "2026-12-06 12:23"
+    },
+    "hr@hiresense.ai": {
+      "user_id": "usr_hr_01",
+      "full_name": "Sarah Jenkins",
+      "email": "hr@hiresense.ai",
+      "password_hash": "e8064b9fe90581ec34d91f4c74e395ed8a434aa3ffb3aca3a99b05ec0dd804d9",
+      "role": "hr",
+      "title": "Lead Technical Recruiter",
+      "created_at": "2026-12-06 12:23"
+    },
+    "manager@hiresense.ai": {
+      "user_id": "usr_mgr_01",
+      "full_name": "David Chen",
+      "email": "manager@hiresense.ai",
+      "password_hash": "e8064b9fe90581ec34d91f4c74e395ed8a434aa3ffb3aca3a99b05ec0dd804d9",
+      "role": "manager",
+      "title": "VP of Engineering",
+      "created_at": "2026-12-06 12:23"
+    }
+  },
+  "jobs": [
+    {
+      "job_id": "job_ai_ml_001",
+      "job_title": "Senior AI / Machine Learning Engineer",
+      "department": "Applied AI & Intelligent Systems",
+      "location": "Hybrid / Remote",
+      "employment_type": "Full-Time",
+      "company_needs": "Scale LLM inference microservices, lower NLP pipeline latency, and formalize MLOps model deployment.",
+      "description_text": "Job Title: Senior AI / Machine Learning Engineer\nDepartment: Applied AI & Intelligent Systems\nLocation: Hybrid / Remote\n\nRole Overview:\nWe are seeking a Senior AI / Machine Learning Engineer to design, train, and deploy scalable ML models and NLP systems into production environments. You will partner with product engineering and data architecture teams to deliver low-latency APIs and reliable inference pipelines.\n\nKey Responsibilities:\n- Architect and optimize machine learning and deep learning models using Python, Scikit-Learn, and PyTorch.\n- Build production NLP pipelines utilizing Transformers, embeddings, and retrieval architectures.\n- Query and structure analytical datasets using SQL and PostgreSQL.\n- Containerize services with Docker and manage resilient deployments on AWS and Kubernetes.\n- Maintain disciplined version control, automated testing, and CI/CD pipelines via Git.\n\nRequired Qualifications:\n- Strong proficiency in Python and core ML ecosystems (NumPy, Pandas, Scikit-Learn, PyTorch).\n- Production experience with SQL databases, Docker containers, and Git workflows.\n- Proven ability to write modular, testable engineering code.\n\nPreferred Skills:\n- Natural Language Processing (NLP), Hugging Face Transformers, FastAPI, AWS, and Kubernetes.",
+      "required_skills": [
+        "Python",
+        "Machine Learning",
+        "Scikit-Learn",
+        "PyTorch",
+        "SQL",
+        "Docker",
+        "Git"
+      ],
+      "preferred_skills": [
+        "NLP",
+        "Transformers",
+        "FastAPI",
+        "AWS",
+        "Kubernetes"
+      ],
+      "target_experience_years": 5.0,
+      "target_education": "Bachelor",
+      "threshold": 60.0,
+      "is_active": true,
+      "created_at": "2026-12-06 12:23"
+    },
+    {
+      "job_id": "job_fullstack_002",
+      "job_title": "Full Stack Python Developer",
+      "department": "Product Engineering",
+      "location": "Hybrid",
+      "employment_type": "Full-Time",
+      "company_needs": "Deliver responsive SaaS customer portals backed by resilient FastAPI and PostgreSQL microservices.",
+      "description_text": "Job Title: Full Stack Python Developer\nDepartment: Product Engineering\nLocation: Hybrid\n\nRole Overview:\nWe are hiring a Full Stack Python Developer to ship end-to-end product features spanning modern React frontends and high-throughput Python APIs.\n\nKey Responsibilities:\n- Build scalable REST APIs and backend services using Python, FastAPI, and Django.\n- Implement responsive frontend applications using React, JavaScript, TypeScript, and modern CSS.\n- Design relational schemas and tune queries in PostgreSQL.\n- Package and deploy applications via Docker and automated Git CI/CD workflows.\n\nRequired Qualifications:\n- Proficiency with Python web frameworks (FastAPI or Django) and React.\n- Solid relational database engineering in PostgreSQL and SQL.\n- Hands-on experience with Docker containerization and Git.",
+      "required_skills": [
+        "Python",
+        "Django",
+        "FastAPI",
+        "React",
+        "PostgreSQL",
+        "Docker",
+        "Git"
+      ],
+      "preferred_skills": [
+        "TypeScript",
+        "Redis",
+        "AWS",
+        "CI/CD",
+        "Next.js"
+      ],
+      "target_experience_years": 3.0,
+      "target_education": "Bachelor",
+      "threshold": 60.0,
+      "is_active": true,
+      "created_at": "2026-12-06 12:23"
+    },
+    {
+      "job_id": "job_devops_003",
+      "job_title": "Cloud & DevOps Engineer",
+      "department": "Infrastructure & Platform Reliability",
+      "location": "Remote",
+      "employment_type": "Full-Time",
+      "company_needs": "Standardize multi-region EKS clusters with Terraform IaC and zero-downtime deployment automation.",
+      "description_text": "Job Title: Cloud & DevOps Engineer\nDepartment: Infrastructure & Platform Reliability\nLocation: Remote\n\nRole Overview:\nWe are seeking a Cloud & DevOps Engineer to automate infrastructure provisioning, Kubernetes orchestration, and release pipelines across AWS environments.\n\nKey Responsibilities:\n- Author reusable Infrastructure-as-Code modules using Terraform for AWS (EC2, S3, EKS, VPC).\n- Manage production Kubernetes clusters, container registries, and Docker deployments.\n- Architect reliable CI/CD automation pipelines and Linux observability tooling.\n- Automate operational runbooks in Python and Bash/Shell.",
+      "required_skills": [
+        "AWS",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "CI/CD",
+        "Linux",
+        "Git"
+      ],
+      "preferred_skills": [
+        "Python",
+        "Bash/Shell",
+        "Microservices"
+      ],
+      "target_experience_years": 4.0,
+      "target_education": "Bachelor",
+      "threshold": 60.0,
+      "is_active": true,
+      "created_at": "2026-12-06 12:23"
+    }
+  ],
+  "applications": [
+    {
+      "app_id": "app_sample_001",
+      "job_id": "job_ai_ml_001",
+      "candidate_name": "Dr. Aris Thorne",
+      "candidate_email": "aris.thorne.ai@example.com",
+      "filename": "Aris_Thorne_AI_Engineer_Resume.pdf",
+      "file_type": "PDF",
+      "extraction_method": "PyMuPDF Layout-Aware",
+      "resume_text": "Dr. Aris Thorne\nSenior Machine Learning & NLP Specialist\nEmail: aris.thorne.ai@example.com | Phone: +1 (555) 234-5678\nLinkedIn: linkedin.com/in/aris-thorne | GitHub: github.com/aristhorne\nLocation: Boston, MA\n\nPROFESSIONAL SUMMARY\nMachine Learning Engineer with 6+ years of experience building scalable AI systems, NLP pipelines, and deep learning architectures. Proven track record taking models from research prototypes to high-scale production using Python, Scikit-Learn, PyTorch, Docker, and AWS.\n\nCORE TECHNICAL SKILLS\n- Programming & Core: Python, SQL, C++, Bash\n- ML & AI: Machine Learning, Deep Learning, NLP, Scikit-Learn, PyTorch, TensorFlow, Transformers, Hugging Face, LLMs, RAG\n- Data & Databases: Pandas, NumPy, PostgreSQL, MongoDB, Redis\n- Cloud & DevOps: Docker, Kubernetes, AWS, Git, CI/CD, Linux\n- Frameworks & APIs: FastAPI, Flask, REST API, Microservices\n\nWORK EXPERIENCE\nLead AI Research Engineer | Synthetix AI Labs (2021 - Present)\n- Architected enterprise NLP question-answering systems leveraging Transformers and PyTorch, improving retrieval precision by 34%.\n- Trained custom classification and regression algorithms using Scikit-Learn and Pandas across large production datasets.\n- Deployed real-time inference microservices packaged in Docker containers and managed on AWS EKS with Kubernetes.\n- Mentored engineers, enforced Git workflow standards, and maintained automated pytest coverage.\n\nMachine Learning Developer | DataVerve Technologies (2018 - 2021)\n- Developed predictive analytics models using Scikit-Learn, XGBoost, and SQL queries.\n- Implemented REST API inference endpoints with FastAPI.\n\nEDUCATION\nPh.D. in Computer Science (Artificial Intelligence) | MIT (2018)\nB.S. in Computer Science | Carnegie Mellon University (2014)",
+      "email": "aris.thorne.ai@example.com",
+      "phone": "+1 (555) 234-5678",
+      "linkedin": "https://linkedin.com/in/aris-thorne",
+      "github": "https://github.com/aristhorne",
+      "page_count": 2,
+      "source": "HR Screening Pool",
+      "status": "Shortlisted for Manager",
+      "hr_notes": "Ph.D. research depth paired with production PyTorch and Kubernetes microservice deployment.",
+      "manager_notes": "",
+      "submitted_at": "2026-12-06 12:23",
+      "updated_at": "2026-12-06 12:23"
+    },
+    {
+      "app_id": "app_sample_002",
+      "job_id": "job_ai_ml_001",
+      "candidate_name": "Priya Sharma",
+      "candidate_email": "priya.sharma@example.com",
+      "filename": "Priya_Sharma_FullStack_Python_Resume.pdf",
+      "file_type": "PDF",
+      "extraction_method": "PyMuPDF Layout-Aware",
+      "resume_text": "Priya Sharma\nSenior Full Stack & Python Backend Developer\nEmail: priya.sharma@example.com | Phone: +1 (555) 876-5432\nLinkedIn: linkedin.com/in/priyasharma-dev | GitHub: github.com/priyasharma\nLocation: Austin, TX\n\nPROFESSIONAL SUMMARY\nSenior Software Developer with 5+ years of experience specializing in Python, Django, FastAPI, and PostgreSQL. Skilled at designing resilient REST APIs, microservices, and interactive web applications with foundational Machine Learning and Docker containerization experience.\n\nTECHNICAL SKILLS\n- Languages: Python, JavaScript, TypeScript, SQL, HTML, CSS\n- Backend & Frameworks: FastAPI, Django, Flask, React, Node.js, REST API, GraphQL\n- Databases: PostgreSQL, MySQL, Redis, SQLite\n- Cloud & Tools: Docker, Git, GitHub Actions, AWS, Linux, Agile/Scrum\n- AI & Data: Pandas, NumPy, Machine Learning, Scikit-Learn\n\nWORK EXPERIENCE\nSenior Backend Engineer | CloudScale Systems (2021 - Present)\n- Designed and maintained high-throughput Python microservices using FastAPI and PostgreSQL handling 2M+ daily requests.\n- Integrated Docker and CI/CD pipelines through Git for automated deployment to AWS ECS.\n- Built internal Scikit-Learn anomaly detection classifiers for system telemetry.\n\nFull Stack Developer | Nexa Solutions (2019 - 2021)\n- Built database schemas and optimized complex SQL queries across PostgreSQL clusters.\n- Developed customer dashboards with Django and React.\n\nEDUCATION\nB.S. in Information Technology | University of Texas at Austin (2019)",
+      "email": "priya.sharma@example.com",
+      "phone": "+1 (555) 876-5432",
+      "linkedin": "https://linkedin.com/in/priyasharma-dev",
+      "github": "https://github.com/priyasharma",
+      "page_count": 2,
+      "source": "HR Screening Pool",
+      "status": "Shortlisted for Manager",
+      "hr_notes": "Strong Python, FastAPI, Docker, and SQL delivery; validate deep learning framework depth in panel.",
+      "manager_notes": "",
+      "submitted_at": "2026-12-06 12:23",
+      "updated_at": "2026-12-06 12:23"
+    },
+    {
+      "app_id": "app_sample_003",
+      "job_id": "job_devops_003",
+      "candidate_name": "Elena Rostova",
+      "candidate_email": "elena.rostova@example.com",
+      "filename": "Elena_Rostova_Cloud_DevOps_Resume.pdf",
+      "file_type": "PDF",
+      "extraction_method": "PyMuPDF Layout-Aware",
+      "resume_text": "Elena Rostova\nSenior Cloud & DevOps Engineer\nEmail: elena.rostova@example.com | Phone: +1 (555) 432-1098\nLinkedIn: linkedin.com/in/elena-rostova | GitHub: github.com/erostova\nLocation: Seattle, WA\n\nPROFESSIONAL SUMMARY\nCloud and Infrastructure Engineer with 7 years of expertise in AWS, Kubernetes, Docker, Terraform, and CI/CD automation. Experienced in Python scripting, Linux infrastructure hardening, and SQL observability pipelines.\n\nTECHNICAL EXPERTISE\n- Cloud Platforms: AWS (EKS, EC2, S3, IAM, CloudWatch), Azure, Google Cloud (GCP)\n- Containers & Orchestration: Docker, Kubernetes, Helm\n- Infrastructure as Code: Terraform, Ansible\n- CI/CD & Version Control: Git, GitHub Actions, Jenkins, GitLab CI\n- Scripting & Storage: Python, Bash/Shell, SQL, Linux Administration\n\nEXPERIENCE\nLead DevOps Engineer | Nimbus Cloud Systems (2020 - Present)\n- Automated deployment of containerized microservices using Kubernetes, Docker, and Terraform on AWS.\n- Configured Git CI/CD pipelines reducing deployment lead time by 45%.\n- Authored Python and Bash automation scripts for health checks and database backups.\n\nSite Reliability Engineer | Apex Digital (2017 - 2020)\n- Administered production Linux clusters, Docker workloads, and Grafana observability.\n\nEDUCATION\nB.S. in Systems Engineering | University of Washington (2017)",
+      "email": "elena.rostova@example.com",
+      "phone": "+1 (555) 432-1098",
+      "linkedin": "https://linkedin.com/in/elena-rostova",
+      "github": "https://github.com/erostova",
+      "page_count": 2,
+      "source": "HR Screening Pool",
+      "status": "Offer Approved",
+      "hr_notes": "7+ years AWS, Kubernetes, and Terraform alignment.",
+      "manager_notes": "Approved for Staff Cloud Engineer offer following architecture review panel.",
+      "submitted_at": "2026-12-06 12:23",
+      "updated_at": "2026-12-06 12:23"
+    },
+    {
+      "app_id": "app_sample_004",
+      "job_id": "job_fullstack_002",
+      "candidate_name": "Alex Rivera",
+      "candidate_email": "candidate@hiresense.ai",
+      "filename": "Alex_Rivera_FullStack_Resume.pdf",
+      "file_type": "PDF",
+      "extraction_method": "PyMuPDF Layout-Aware",
+      "resume_text": "Alex Rivera\nFull Stack Software Engineer\nEmail: candidate@hiresense.ai | Phone: +1 (555) 901-2345\nLinkedIn: linkedin.com/in/alex-rivera-eng | GitHub: github.com/alexrivera\nLocation: San Francisco, CA\n\nPROFESSIONAL SUMMARY\nFull Stack Software Engineer with 4 years of experience delivering responsive web applications and scalable backend services using Python, FastAPI, React, TypeScript, and PostgreSQL.\n\nTECHNICAL SKILLS\n- Languages: Python, JavaScript, TypeScript, SQL, HTML, CSS\n- Frameworks: React, Next.js, FastAPI, Django, REST API\n- Databases & Cloud: PostgreSQL, Redis, Docker, Git, AWS\n- Testing & Process: Unit Testing, pytest, Agile/Scrum\n\nWORK EXPERIENCE\nFull Stack Engineer | PixelCraft Interactive (2022 - Present)\n- Built interactive SaaS analytics dashboards using React, TypeScript, and Next.js backed by FastAPI REST endpoints.\n- Managed relational models and query indexing in PostgreSQL.\n- Containerized development and staging environments with Docker and GitHub Actions.\n\nSoftware Developer | Horizon Labs (2020 - 2022)\n- Developed internal workflow tools using Django, Python, and PostgreSQL.\n- Implemented automated pytest test suites and peer code reviews.\n\nEDUCATION\nB.S. in Software Engineering | San Jose State University (2020)",
+      "email": "candidate@hiresense.ai",
+      "phone": "+1 (555) 901-2345",
+      "linkedin": "https://linkedin.com/in/alex-rivera-eng",
+      "github": "https://github.com/alexrivera",
+      "page_count": 1,
+      "source": "Candidate Portal",
+      "status": "Under HR Review",
+      "hr_notes": "Strong Python/FastAPI/React/PostgreSQL alignment; scheduled for recruiter screen.",
+      "manager_notes": "",
+      "submitted_at": "2026-12-06 12:23",
+      "updated_at": "2026-12-06 12:23"
+    }
+  ]
+}
